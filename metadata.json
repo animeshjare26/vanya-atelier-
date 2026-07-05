@@ -1,0 +1,6 @@
+{
+  "name": "Vanya Atelier & Heritage",
+  "description": "An award-winning, highly immersive digital showroom and luxury bridal wear atelier specializing in royal Indian wedding fashion, Sherwanis, and luxury coordinates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
